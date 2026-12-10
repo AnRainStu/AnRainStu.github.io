@@ -4,6 +4,7 @@
 
 - 线上站点：https://phh2.top
 - GitHub Pages 镜像：https://anrainstu.github.io/
+- Arch Linux ARM 软件源：[`wvkbd-touch-drag` 安装与签名配置](https://github.com/AnRainStu/wvkbd-touch-drag#using-it-on-an-arm64-tablet)
 - ROM 档案：https://phh2.top/rom/
 - 源码仓库：https://github.com/AnRainStu/AnRain-Blog
 - 开源项目：https://github.com/AnRainStu
